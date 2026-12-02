@@ -43,3 +43,15 @@ Constraints:
 
 '''
 
+from bisect import bisect_left
+
+def smallerNumbersThanCurrent(nums):
+    nums_sorted = sorted(nums)
+
+    result = [bisect_left(nums_sorted,num) for num in nums]
+    return result
+
+if __name__ == "__main__":
+    nums = [8,1,2,2,3]
+    print(smallerNumbersThanCurrent(nums))
+
