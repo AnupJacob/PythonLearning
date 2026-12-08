@@ -38,8 +38,13 @@ Follow up: Could you do it without extra space and in O(n) runtime? You may assu
 
 class Solution:
     def findDisappearedNumbers(nums):
+        result = []
+        setnums = set(nums)
+        for i in range(1,len(nums)):
+            if i not in setnums:
+                result.append(i)
 
-        return nums
+        return result
 
 
     if __name__ == "__main__":
