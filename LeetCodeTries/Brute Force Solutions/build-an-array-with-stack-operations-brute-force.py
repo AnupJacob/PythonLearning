@@ -67,10 +67,21 @@ target is strictly increasing.
 
 class Solution:
     def buildArray(target: list[int], n: int) -> list[str]:
+        result = []
+        maxtarget = max(target)
+        print(maxtarget)
+        for i in range (1,n+1):
+            if i <= maxtarget:
+                if i in target:
+                    result.append("Push")
+                else:
+                    result.append("Push")
+                    result.append("Pop")
 
-        return
+        return result
+
 
     if __name__ == "__main__":
-        target = [1, 2, 3]
+        target = [1,3]
         n = 3
-        buildArray(target,n)
+        print(buildArray(target,n))
