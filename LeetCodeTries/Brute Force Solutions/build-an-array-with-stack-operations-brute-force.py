@@ -63,3 +63,14 @@ Constraints:
 target is strictly increasing.
 
 '''
+
+
+class Solution:
+    def buildArray(target: list[int], n: int) -> list[str]:
+
+        return
+
+    if __name__ == "__main__":
+        target = [1, 2, 3]
+        n = 3
+        buildArray(target,n)
